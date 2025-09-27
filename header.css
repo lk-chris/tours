@@ -1,0 +1,149 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", Helvetica, sans-serif;
+}
+nav{
+    background-color: white;
+    font-size: 18px;
+    z-index: 999;
+    
+}
+nav li{
+    height: 50px;
+}
+nav li:first-child{
+    margin-right: auto;
+}
+nav li a{
+    text-decoration: none;
+    color: #f75ea2;
+    padding: 0px 30px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+nav li a:hover{
+    color: white;
+    background-color: #f75ea2;
+    transition: 0.3s ease-in-out;
+}
+nav ul{
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    align-items: center;
+    width: 100%;
+}
+.hidesidebar{
+    margin-right: auto;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.sidebar{
+    position: fixed;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    height: 100vh;
+    width: 250px;
+    top: 0;
+    right: 0;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0.541);
+    backdrop-filter: blur(10px);
+}
+
+.sidebar li{
+    width: 100%;
+}
+.sidebar img{
+    margin-top: 10px;
+    margin-left: 10px
+}
+.sidebar img:active{
+    background-color: #f75ea380;
+}
+.menu{
+    display: none;
+}
+@media(max-width: 800px){
+    .page-links-desk{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+}
+@media(max-width: 400px){
+    .sidebar{
+        width: 100%;
+    }
+}
+
+
+.hero{
+    height: 85vh;
+    background: url(family.jpg) center/cover
+    no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.hero::before{
+    content: ;
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+.hero h1{
+    margin-bottom: 15px;
+    color: #f75ea2;
+}
+.hero p{
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 8px;
+}
+.hero button{
+    background-color: white;
+    color: #f75ea2;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 16px;
+}
+.hero button:hover{
+    border: #f75ea2;
+    border-width: 1px;
+    color: white;
+    background-color: #f75ea2;
+    transition: 0.3s ease-in;
+}
+@media(max-width: 600px){
+    .hero h1{
+        font-size: 1.8rem;
+    }
+    .hero p{
+        font-size: 14px;
+    }
+}
+@media(max-width: 400px){
+    .hero h1{
+        font-size: 1.3rem;
+    }
+    .hero p{
+        font-size: 8px;
+    }
+}
